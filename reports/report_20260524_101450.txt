@@ -1,0 +1,29 @@
+============================================================
+   NETWORK TRAFFIC MONITOR — ALERT REPORT
+============================================================
+Generated : 2026-05-24T10:14:50.111276
+Total Packets Captured : 200
+Total Alerts Triggered : 61
+
+PROTOCOL BREAKDOWN
+------------------------------
+  TCP        68 packets
+  UDP        66 packets
+  ICMP       66 packets
+
+TOP SOURCE IPs
+------------------------------
+  192.168.1.1          15 packets
+  192.168.1.19         14 packets
+  172.16.0.3           14 packets
+  192.168.1.18         12 packets
+  192.168.1.12         12 packets
+  192.168.1.15         12 packets
+  192.168.1.5          11 packets
+  192.168.1.11         11 packets
+  192.168.1.7          10 packets
+  192.168.1.13         10 packets
+
+TOP DESTINATION PORTS
+------------------------------
+  Port 5432     25 packets
