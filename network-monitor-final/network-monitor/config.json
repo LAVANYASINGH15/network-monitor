@@ -1,6 +1,0 @@
-{
-  "max_packets_per_second": 100,
-  "suspicious_ports": [4444, 5555, 6666, 7777, 8888, 9999, 31337, 1337],
-  "max_unique_ips_per_minute": 50,
-  "max_failed_connections": 20
-}
